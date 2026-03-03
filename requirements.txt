@@ -1,0 +1,7 @@
+Flask==3.0.0
+SQLAlchemy==2.0.23
+firecrawl-py==1.0.0
+requests==2.31.0
+sentence-transformers>=2.3.0
+chromadb==0.4.22
+anthropic>=0.39.0
